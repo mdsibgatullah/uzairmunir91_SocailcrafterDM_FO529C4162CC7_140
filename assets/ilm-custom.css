@@ -1,0 +1,22 @@
+
+.m-mega-menu.m-gradient.m-color-default {
+    background: transparent;
+}
+.m-header__left.m\:w-5\/12.menu-active{
+    position: relative;
+}
+.m-header__left.m\:w-5\/12.menu-active::after{
+    display: block;
+    position: absolute;
+    content: "";
+    width: 80%;
+    height: 100vh;
+    left: 0;
+    top: 0;
+    background-color: #ffffff;
+    z-index: -1;
+}
+
+ul.m-sub-menu.m-sub-menu--level-2 {
+    height: 0;
+}
