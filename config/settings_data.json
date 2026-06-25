@@ -33,6 +33,7 @@
     "spacing_sections_mobile": 0,
     "page_transition": false,
     "animations": "none",
+    "animation_duration": 0.1,
     "pcard_layout": "5",
     "pcard_alignment": "left",
     "pcard_image_ratio": "3/4",
@@ -92,6 +93,16 @@
       "7924418359578431505": {
         "type": "shopify://apps/seoant-ai-seo/blocks/seoant-core/8e57283b-dcb0-4f7b-a947-fb5c57a0d59d",
         "disabled": false,
+        "settings": {}
+      },
+      "1804893150726543839": {
+        "type": "shopify://apps/nova-multi-currency-converter/blocks/app-embed/a5be3c35-cbd0-46a1-ac3a-1ace57a9c1ce",
+        "disabled": false,
+        "settings": {}
+      },
+      "855628211100114053": {
+        "type": "shopify://apps/klaviyo-email-marketing-sms/blocks/klaviyo-onsite-embed/2632fe16-c075-4321-a88b-50b567f42507",
+        "disabled": true,
         "settings": {}
       }
     },

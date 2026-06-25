@@ -1,15 +1,14 @@
-
 .m-mega-menu.m-gradient.m-color-default {
     background: transparent;
 }
-.m-header__left.m\:w-5\/12.menu-active{
+.m-header__left.m\:w-5\/12.menu-active {
     position: relative;
 }
-.m-header__left.m\:w-5\/12.menu-active::after{
+.m-header__left.m\:w-5\/12.menu-active::after {
     display: block;
     position: absolute;
     content: "";
-    width: 80%;
+    width: 100%;
     height: 100vh;
     left: 0;
     top: 0;
@@ -19,4 +18,11 @@
 
 ul.m-sub-menu.m-sub-menu--level-2 {
     height: 0;
+}
+
+.m-mega-menu.m-gradient.m-color-default {
+    transition: 0s !important;
+}
+a.m-menu__link {
+    transition: 0s !important;
 }
